@@ -1,11 +1,9 @@
 # chatgpt.com tweaks
 
-Userscript tweaks for `chatgpt.com` and `chat.openai.com`.
+A tiny userscript for one ChatGPT annoyance: during early page load, ChatGPT hydration can replace the composer you are already typing into. This script protects that exact input element so your text stays put.
+
+It does not save drafts or restore text later. It just keeps the live composer node alive until you submit or clear it.
 
 Install with Violentmonkey: [chatgpt.com-tweaks.user.js](https://raw.githubusercontent.com/Mayurifag/chatgpt.com-tweaks/dist/chatgpt.com-tweaks.user.js)
 
-Working features:
-
-- Keeps the exact ChatGPT composer element attached while it is focused or contains text, so early page hydration does not replace the element being typed into.
-- Releases composer protection on submit and does not use draft storage or text restore.
-- Logs composer detection, protection, DOM replacement, reattach attempts, release events, and route changes with the `[chatgpt.com-tweaks]` prefix.
+Tiny roast: for frontier-model salaries, the text box should probably survive hydration without a userscript bodyguard.
